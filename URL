@@ -1,0 +1,51 @@
+Bài 1
+1.Lấy danh sách toàn bộ bác sĩ.
+GET /doctors
+
+2.Lấy thông tin chi tiết một bác sĩ theo ID.
+GET /doctors/{id}
+
+3.Thêm mới một bác sĩ.
+POST /doctors
+
+4.Cập nhật thông tin bác sĩ.
+PUT /doctors/{id}
+
+5.Xóa bác sĩ khỏi hệ thống.
+DELETE /doctors/{id}
+
+
+
+
+
+
+
+Bài 2
+TH1: Người dùng gửi yêu cầu đặt lịch khám nhưng bỏ trống tên bệnh nhân.
+400 Bad Request
+
+TH2: Tìm kiếm hồ sơ bệnh án với ID là 999 nhưng trong Database không tồn tại.
+404 Not Found
+
+TH3: Hệ thống đang chạy thì Database MySQL bị sập, không thể truy vấn dữ liệu.
+500 Internal Server Error
+
+TH4: Người dùng nhập tuổi bệnh nhân là -5 (Dữ liệu không hợp lệ về mặt logic).
+400 Bad Request
+
+
+
+
+
+
+
+Bài 3
+Yêu cầu: Thiết kế các Endpoint chuẩn cho các yêu cầu sau:
+Lấy tất cả lịch hẹn của một bác sĩ cụ thể (theo doctorId).
+GET /doctors/{doctorId}/appointments
+
+Lấy một đơn thuốc cụ thể của một bệnh nhân cụ thể.
+GET /patients/{patientId}/prescriptions/{prescriptionId}
+
+Thêm một đơn thuốc mới cho bệnh nhân.
+POST /patients/{patientId}/prescriptions
